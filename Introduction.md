@@ -59,25 +59,21 @@ db.createUser({
 
 `db.auth("new_username", "new_password")`
 
-<aside class="warning">
-Warning: you need to manually update the development database if you want your local changes to work on the development branch.
-</aside>
+> :warning: you need to manually update the development database if you want your local changes to work on the development branch.
 
 ## Server
 
 Our development server runs on bare metal cloud, using Kubernetes. By default, Terraform will create 3 virtual machines, one of them is master node, and two are worker nodes. 
 
-<aside class="warning">
-You must have at least a 4 core CPU, and a 6GB RAM. 
-</aside>
+> :warning: You must have at least a 4 core CPU, and a 6GB RAM. 
 
 To run the development server, go to `k8s/terraform/` folder, and run: 
 
-`terraform init`
-
-`terraform plan`
-
-`terraform apply`
+```
+$ terraform init
+$ terraform plan
+$ terraform apply
+```
 
 This process will take a while, after that, 3 VMs will be created with the following IP addresses:
 
